@@ -1,0 +1,40 @@
+{
+  "name": "voice-helper",
+  "displayName": "Voice to Text Helper",
+  "description": "Quick voice-to-text transcription tool",
+  "version": "1.0.0",
+  "publisher": "local",
+  "engines": {
+    "vscode": "^1.74.0"
+  },
+  "categories": [
+    "Other"
+  ],
+  "activationEvents": [
+    "onStartupFinished"
+  ],
+  "main": "./extension.js",
+  "contributes": {
+    "commands": [
+      {
+        "command": "voice-helper.start",
+        "title": "Voice to Text",
+        "icon": "$(mic)"
+      }
+    ],
+    "menus": {
+      "editor/title": [
+        {
+          "command": "voice-helper.start",
+          "group": "navigation"
+        }
+      ]
+    }
+  },
+  "scripts": {
+    "package": "vsce package"
+  },
+  "devDependencies": {
+    "@types/vscode": "^1.74.0"
+  }
+}
